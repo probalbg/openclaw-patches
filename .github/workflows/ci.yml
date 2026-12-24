@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   validate:
-    name: Validate patch scripts without applying them
+    name: OpenClaw Patches CI
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
