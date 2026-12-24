@@ -16,12 +16,12 @@ concurrency:
 
 jobs:
   validate:
-    name: Validate patch scripts without applying them
+    name: OpenClaw Patches CI
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - name: Check out source
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Check shell syntax
         run: |
           set -euo pipefail
